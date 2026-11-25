@@ -4,4 +4,4 @@ python-multipart>=0.0.9
 yt-dlp>=2025.1.15
 openai>=1.50,<3
 opencv-python-headless>=4.9,<5
-faster-whisper>=1.0,<2\n
+faster-whisper>=1.0
